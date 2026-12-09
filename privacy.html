@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The draft privacy policy for the CommsCord Android alpha.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#111518">
+  <link rel="icon" href="assets/commscord-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Privacy Policy Draft — CommsCord</title>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-icon" aria-hidden="true"></span>CommsCord
+      </a>
+      <a class="alpha-link" href="index.html#alpha">Android alpha</a>
+    </div>
+  </header>
+
+  <main class="container policy" id="main">
+    <p class="eyebrow">CommsCord alpha</p>
+    <h1>Privacy policy</h1>
+    <p class="draft-note"><strong>Draft.</strong> Operator and privacy contact details are pending.</p>
+    <p>CommsCord is an Android app for tracking and optionally sharing a manually started driving session. This policy covers the current alpha. The project operator is [operator name]. For privacy questions or requests, contact [privacy email].</p>
+
+    <section>
+      <h2>Location and driving activity</h2>
+      <p>During an active drive session, including while you use another app, CommsCord uses GPS with your permission to estimate your speed and match your road to look up its mapped speed limit. The app processes individual GPS fixes on your device and keeps no saved drive history. The demo uses sample data and can run without location permission.</p>
+    </section>
+
+    <section>
+      <h2>Music activity</h2>
+      <p>If you enable the music option and grant Android notification access, CommsCord reads the title and artist, when available, from the active media session during a drive. The app uses this access for media metadata and does not read message contents or store a listening history. You can turn off the option in CommsCord or revoke notification access in Android Settings.</p>
+    </section>
+
+    <section>
+      <h2>Road data</h2>
+      <p>During a drive, CommsCord sends nearby area bounds derived from rounded coordinates to public Overpass providers to retrieve OpenStreetMap road data. When you request an offline map download, the app sends the geographic bounds of the area you selected. Providers receive those bounds and standard connection information such as your IP address. Place search uses a catalogue included with the app. Manually downloaded maps stay on your device until you remove the area or clear the app’s data.</p>
+    </section>
+
+    <section>
+      <h2>Discord activity</h2>
+      <p>In the Discord-enabled build, <strong>Start drive &amp; share to Discord</strong> sends drive status, the session start time, and the optional speed, mapped limit, and track fields you select through Discord on the same device. The Discord activity payload contains no route or GPS coordinates. Your Discord activity privacy settings affect who can see it.</p>
+    </section>
+
+    <section>
+      <h2>Artwork</h2>
+      <p>When you select an automatic road scene, CommsCord determines a broad area on the device during a live drive. It can use a built-in regional photo. When the app requests an image from the optional artwork service, the service receives only a region key representing a named area or a roughly one-degree geographic cell. The service reuses a shared image or sends a description of the region to OpenAI to generate one. The landscape on your Discord card can suggest your general area. The phone keeps the most recently loaded regional image and replaces it when the next one is ready. Automatic artwork requests include no installation ID, exact location, or route history.</p>
+      <p>When you publish a car photo, CommsCord sends a metadata-stripped copy to the service for safety checks and hosting. Regional artwork and published car photos have links that Discord and anyone else with the link can open. Published images stay on the host until the operator removes them.</p>
+      <p>CommsCord sends a random installation ID with personal artwork requests. The renderer stores a hash of that ID in its daily usage counters to apply the free allowance. It clears older counters as new requests arrive.</p>
+    </section>
+
+    <section>
+      <h2>Your choices</h2>
+      <p>You can stop a drive in the app or from its notification, revoke location or notification access in Android Settings, and clear downloaded road data from the app. Use the privacy contact above for questions or requests about your information.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-icon" aria-hidden="true"></span>CommsCord
+      </a>
+      <nav class="footer-nav" aria-label="Policy pages">
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
