@@ -6,7 +6,7 @@ The homepage describes the Android alpha. Add an alpha download or signup link w
 
 ## Images
 
-- `assets/android-live.png` and `assets/android-artwork.png` show the CommsCord Android alpha. The Discord activity example on the homepage uses sample data.
+- `assets/android-live.png` and `assets/android-artwork.png` show the CommsCord Android alpha.
 - `assets/commscord-icon.png` is the CommsCord app artwork.
 - `assets/road-at-dusk.jpg` was created with the built-in ImageGen tool and exported as JPEG for the web.
 

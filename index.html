@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="CommsCord is an Android app that shares your driving activity through Discord Rich Presence. Choose which details appear on your profile.">
-  <meta name="theme-color" content="#111518">
+  <meta name="theme-color" content="#071020">
   <link rel="icon" href="assets/commscord-icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <title>CommsCord — Driving activity for Discord</title>
@@ -26,63 +26,64 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <img class="hero-image" src="assets/road-at-dusk.jpg" width="1774" height="887" alt="" fetchpriority="high">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Driving activity for Discord</p>
-          <h1 id="hero-title">On the road.<br><em>On Discord.</em></h1>
-          <p class="hero-description">CommsCord puts your drive on your Discord profile. Share an “On the road” status, or add your speed, current track, and artwork.</p>
+          <p class="section-label"><span>Driving activity for Discord</span></p>
+          <h1 id="hero-title">Your drive.<br><em>On Discord.</em></h1>
+          <p class="hero-description">Start a drive in CommsCord and share your activity with friends on your Discord profile.</p>
+
+          <figure class="discord-playing-example">
+            <div class="discord-playing-card">
+              <p class="discord-playing-heading">Playing</p>
+              <div class="discord-playing-content">
+                <img src="assets/commscord-icon.png" width="62" height="62" alt="">
+                <div>
+                  <strong>CommsCord</strong>
+                  <p>On the road</p>
+                  <p class="discord-playing-time" aria-label="24 seconds elapsed">0:24</p>
+                </div>
+              </div>
+            </div>
+            <figcaption>Illustration of the Discord profile activity</figcaption>
+          </figure>
+
           <a class="button button-primary" href="#how-it-works">See how it works</a>
         </div>
 
-        <figure class="presence">
-          <figcaption class="presence-label">Example Discord activity</figcaption>
-          <div class="presence-body">
-            <img src="assets/road-at-dusk.jpg" width="96" height="96" alt="">
-            <div class="presence-details">
-              <strong>CommsCord</strong>
-              <p>On the road</p>
-              <p class="presence-track">Northbound · Example track</p>
-              <p class="presence-time">00:24 elapsed</p>
-            </div>
-          </div>
+        <figure class="screen-stage cut-panel hero-screen">
+          <img class="app-screen" src="assets/android-live.png" width="1080" height="2400" alt="CommsCord’s Live tab with a Discord preview, three sharing switches, and a Start drive button." fetchpriority="high">
+          <figcaption>CommsCord on Android</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="section how-section" id="how-it-works" aria-labelledby="how-title">
-      <div class="container how-layout">
-        <div class="how-copy">
-          <p class="eyebrow">How it works</p>
-          <h2 id="how-title">From your phone<br class="wide-break"> to your profile.</h2>
-          <p class="section-intro">Use the Discord-enabled build with Discord signed in on the same Android phone.</p>
-          <ol class="steps">
-            <li>
-              <h3>Start while parked</h3>
-              <p>Choose what to show, then tap <strong>Start drive &amp; share to Discord</strong>.</p>
-            </li>
-            <li>
-              <h3>Drive with the session running</h3>
-              <p>CommsCord keeps the session active in the background so you can use other apps.</p>
-            </li>
-            <li>
-              <h3>End the drive</h3>
-              <p>Tap <strong>End drive</strong> in CommsCord or in the Android notification to clear the activity.</p>
-            </li>
-          </ol>
-        </div>
-        <figure class="screen-stage live-stage">
-          <img class="app-screen" src="assets/android-live.png" width="1080" height="2400" alt="CommsCord’s Live tab with a Discord preview, three sharing switches, and a Start drive button." loading="lazy">
-          <figcaption>Live tab on Android</figcaption>
-        </figure>
+      <div class="container">
+        <p class="section-label"><span>How it works</span></p>
+        <h2 id="how-title">From your phone to your profile.</h2>
+        <p class="section-intro">Use the Discord-enabled build with Discord signed in on the same Android phone.</p>
+        <ol class="steps">
+          <li>
+            <h3>Start while parked</h3>
+            <p>Choose what to show, then tap <strong>Start drive &amp; share to Discord</strong>.</p>
+          </li>
+          <li>
+            <h3>Drive with the session running</h3>
+            <p>CommsCord keeps the session active in the background so you can use other apps.</p>
+          </li>
+          <li>
+            <h3>End the drive</h3>
+            <p>Tap <strong>End drive</strong> in CommsCord or in the Android notification to clear the activity.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
     <section class="section sharing-section" id="sharing" aria-labelledby="sharing-title">
       <div class="container sharing-layout">
         <div class="sharing-copy">
-          <p class="eyebrow">What you share</p>
-          <h2 id="sharing-title">Make the card yours.</h2>
+          <p class="section-label"><span>What you share</span></p>
+          <h2 id="sharing-title">Choose what you share.</h2>
           <p class="section-intro">Your drive status and elapsed time are the starting point. Each extra detail has its own control.</p>
           <dl class="sharing-list">
             <div>
@@ -104,7 +105,7 @@
           </dl>
           <p class="privacy-note">CommsCord keeps no drive history. <a href="privacy.html">Read the privacy draft</a>.</p>
         </div>
-        <figure class="screen-stage artwork-stage">
+        <figure class="screen-stage cut-panel artwork-stage">
           <img class="app-screen" src="assets/android-artwork.png" width="1080" height="2400" alt="CommsCord’s Artwork tab showing choices for the app icon, road scene, and car photo." loading="lazy">
           <figcaption>Artwork tab on Android</figcaption>
         </figure>
@@ -112,9 +113,9 @@
     </section>
 
     <section class="alpha-section" id="alpha" aria-labelledby="alpha-title">
-      <div class="container alpha-inner">
+      <div class="container cut-panel alpha-inner">
         <div>
-          <p class="eyebrow">Android 8.0 and up</p>
+          <p class="section-label"><span>Android 8.0 and up</span></p>
           <h2 id="alpha-title">CommsCord alpha</h2>
         </div>
         <p>If you have an alpha build, tap <strong>Try a demo</strong> in the app to see a sample drive. The demo works without location or notification access.</p>
