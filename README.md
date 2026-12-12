@@ -1,6 +1,6 @@
 # CommsCord website
 
-Open `index.html` in a browser for a local preview. The site uses plain HTML and shared CSS. To host it, serve this directory as static files.
+Serve this directory as static files to preview the site, including the animated homepage. For example, run `python -m http.server 8000 --bind 127.0.0.1` and open [http://127.0.0.1:8000](http://127.0.0.1:8000). The site uses plain HTML, shared CSS, and JavaScript.
 
 The homepage describes the Android alpha. Add an alpha download or signup link when its destination is available. The privacy and terms pages use the app’s existing drafts and mark missing operator and contact information.
 
@@ -8,6 +8,7 @@ The homepage describes the Android alpha. Add an alpha download or signup link w
 
 - `assets/android-live.png` and `assets/android-artwork.png` show the CommsCord Android alpha.
 - `assets/commscord-icon.png` is the CommsCord app artwork.
+- `assets/passenger-cabin.webp` and `assets/passenger-highway.webp` are the ImageGen artwork layers for the Passenger Seat animation in `hero.js`.
 - `assets/road-at-dusk.jpg` was created with the built-in ImageGen tool and exported as JPEG for the web.
 
 <details>

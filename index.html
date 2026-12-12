@@ -7,75 +7,80 @@
   <meta name="theme-color" content="#071020">
   <link rel="icon" href="assets/commscord-icon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
+  <script src="hero.js" defer></script>
   <title>CommsCord — Driving activity for Discord</title>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
+  <header class="site-header home-header">
     <div class="container header-inner">
       <a class="wordmark" href="index.html">
         <span class="wordmark-icon" aria-hidden="true"></span>CommsCord
       </a>
-      <nav class="primary-nav" aria-label="Main navigation">
-        <a href="#how-it-works">How it works</a>
-        <a href="#sharing">What you share</a>
-      </nav>
       <a class="alpha-link" href="#alpha">Android alpha</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <img class="hero-highway" src="assets/passenger-highway.webp" width="1774" height="887" alt="">
+        <img class="hero-cabin-original" src="assets/passenger-cabin-steering.webp" width="1774" height="887" alt="" fetchpriority="high">
+        <img class="hero-cabin-fill" src="assets/passenger-cabin-fill.webp" width="1774" height="887" alt="" hidden>
+        <img class="hero-driver" src="assets/passenger-driver.webp" width="1774" height="887" alt="" hidden>
+        <canvas class="hero-animation" width="1440" height="720" hidden></canvas>
+      </div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="section-label"><span>Driving activity for Discord</span></p>
           <h1 id="hero-title">Your drive.<br><em>On Discord.</em></h1>
-          <p class="hero-description">Start a drive in CommsCord and share your activity with friends on your Discord profile.</p>
+          <p class="hero-description">Share your drive with friends through Discord Rich Presence.</p>
+        </div>
 
+        <div class="hero-demo">
+          <section class="hero-phone" aria-label="CommsCord phone demo">
+            <div class="phone-wordmark">
+              <span class="wordmark-icon" aria-hidden="true"></span>CommsCord
+            </div>
+            <div class="phone-status">
+              <span class="phone-tab">Live</span>
+              <span>Preview only</span>
+            </div>
+            <fieldset class="share-settings" disabled>
+              <legend>Include on Discord card</legend>
+              <label class="share-option">
+                <span>Current speed</span>
+                <input role="switch" type="checkbox" value="speed">
+                <span class="share-switch" aria-hidden="true"></span>
+              </label>
+              <label class="share-option">
+                <span>Mapped speed limit</span>
+                <input role="switch" type="checkbox" value="limit">
+                <span class="share-switch" aria-hidden="true"></span>
+              </label>
+              <label class="share-option">
+                <span>Current track</span>
+                <input role="switch" type="checkbox" value="track">
+                <span class="share-switch" aria-hidden="true"></span>
+              </label>
+            </fieldset>
+          </section>
           <figure class="discord-playing-example">
             <div class="discord-playing-card">
               <p class="discord-playing-heading">Playing</p>
               <div class="discord-playing-content">
                 <img src="assets/commscord-icon.png" width="62" height="62" alt="">
-                <div>
+                <div class="discord-playing-fields">
                   <strong>CommsCord</strong>
-                  <p>On the road</p>
+                  <p class="discord-playing-details">On the road</p>
+                  <p class="discord-playing-track" hidden>Vale — Drift</p>
                   <p class="discord-playing-time" aria-label="24 seconds elapsed">0:24</p>
                 </div>
               </div>
             </div>
+            <span class="visually-hidden presence-announcement" role="status"></span>
             <figcaption>Illustration of the Discord profile activity</figcaption>
           </figure>
-
-          <a class="button button-primary" href="#how-it-works">See how it works</a>
         </div>
-
-        <figure class="screen-stage cut-panel hero-screen">
-          <img class="app-screen" src="assets/android-live.png" width="1080" height="2400" alt="CommsCord’s Live tab with a Discord preview, three sharing switches, and a Start drive button." fetchpriority="high">
-          <figcaption>CommsCord on Android</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="section how-section" id="how-it-works" aria-labelledby="how-title">
-      <div class="container">
-        <p class="section-label"><span>How it works</span></p>
-        <h2 id="how-title">From your phone to your profile.</h2>
-        <p class="section-intro">Use the Discord-enabled build with Discord signed in on the same Android phone.</p>
-        <ol class="steps">
-          <li>
-            <h3>Start while parked</h3>
-            <p>Choose what to show, then tap <strong>Start drive &amp; share to Discord</strong>.</p>
-          </li>
-          <li>
-            <h3>Drive with the session running</h3>
-            <p>CommsCord keeps the session active in the background so you can use other apps.</p>
-          </li>
-          <li>
-            <h3>End the drive</h3>
-            <p>Tap <strong>End drive</strong> in CommsCord or in the Android notification to clear the activity.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
